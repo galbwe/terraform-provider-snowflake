@@ -20,6 +20,7 @@ func init() {
 		connectionsDef,
 		cortexSearchServicesDef,
 		dataMetricFunctionReferencesDef,
+		dataMetricFunctionsDef,
 		eventTablesDef,
 		externalFunctionsDef,
 		externalVolumesDef,
